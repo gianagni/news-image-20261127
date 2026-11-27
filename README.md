@@ -1,7 +1,8 @@
 # news-image-20261127
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261127-blue)](https://make.fun/bounty/news-image-20261127)
-[![repo](https://img.shields.io/badge/repo-gianagni%2Fnews--image--20261127-lightgrey)](https://github.com/gianagni/news-image-20261127)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/gianagni/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/gianagni/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 A front-page image summing up the world news of Friday 27 November 2026: an Iranian drone strike kills two Italians in Kuwait, Thanksgiving storms ground US travel, and Hamas weighs its reply in Gaza.
 
